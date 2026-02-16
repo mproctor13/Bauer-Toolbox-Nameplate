@@ -1,9 +1,9 @@
 {
-  "name": "openscad-playground",
-  "version": "0.1.0",
+  "name": "openscad-test",
+  "version": "0.0.1",
   "private": true,
   "type": "module",
-  "homepage": "https://ochafik.com/openscad2/",
+  "homepage": "https://mproctor13.github.io/Bauer-Toolbox-Nameplate/",
   "dependencies": {
     "@gltf-transform/core": "^4.1.1",
     "@gltf-transform/extensions": "^4.1.1",
@@ -81,7 +81,7 @@
     "ts-loader": "^9.5.1",
     "tslib": "^2.8.1",
     "typescript": "^5.9.2",
-    "webpack": "^5.97.1",
+    "webpack": "^5.105.2",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.0",
     "workbox-webpack-plugin": "^7.3.0"
